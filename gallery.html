@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="TCR PRIDE photo gallery – Explore images of our premium rooms, elegant lobby, modern bathrooms, corridors, and hotel exterior.">
+    <title>Gallery | TCR PRIDE – Premium City Hotel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">TCR <span>PRIDE</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="floors.html">Floors</a>
+                <a href="amenities.html">Amenities</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="location.html">Location</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <span class="section-subtitle">Visual Tour</span>
+            <h1>Photo <span style="color:var(--clr-accent)">Gallery</span></h1>
+            <p class="section-desc" style="margin-bottom:0;">Take a visual tour of TCR PRIDE's premium spaces</p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="gallery-filters fade-in">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="rooms">Rooms</button>
+                <button data-filter="lobby">Lobby</button>
+                <button data-filter="exterior">Exterior</button>
+                <button data-filter="corridors">Corridors</button>
+                <button data-filter="bathrooms">Bathrooms</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="gallery-grid">
+                <!-- Rooms -->
+                <div class="gallery-item fade-in" data-category="rooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3C2415, #7A5A3A);">🛏️
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="rooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #5C3A24, #8B6F47);">🛏️
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="rooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4A2E1A, #6B4D33);">🛋️
+                    </div>
+                </div>
+
+                <!-- Lobby -->
+                <div class="gallery-item fade-in" data-category="lobby">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2B3038, #4A5568);">🏨
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="lobby">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1E2228, #374151);">🛎️
+                    </div>
+                </div>
+
+                <!-- Exterior -->
+                <div class="gallery-item fade-in" data-category="exterior">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a3a5c, #2B3038);">🏢
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="exterior">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2d4a6f, #1E2228);">🌆
+                    </div>
+                </div>
+
+                <!-- Corridors -->
+                <div class="gallery-item fade-in" data-category="corridors">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #3C2415, #2B3038);">🚪
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="corridors">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #5C3A24, #333940);">💡
+                    </div>
+                </div>
+
+                <!-- Bathrooms -->
+                <div class="gallery-item fade-in" data-category="bathrooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4A5568, #718096);">🚿
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="bathrooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #5A6A7E, #8A9AB0);">🛁
+                    </div>
+                </div>
+                <div class="gallery-item fade-in" data-category="bathrooms">
+                    <div class="gallery-placeholder" style="background: linear-gradient(135deg, #4A5F73, #6B8299);">🪞
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <div class="lightbox-content" id="lightbox-content"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">TCR <span>PRIDE</span></div>
+                    <p>Premium city hotel offering modern comfort, elegant interiors, and exceptional hospitality in the
+                        heart of Guntur.</p>
+                    <div class="footer-social" style="margin-top:1rem;">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📸</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="amenities.html">Amenities</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="floors.html">Floors</a></li>
+                        <li><a href="location.html">Location</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+917075206045">📞 +91 7075206045</a></li>
+                        <li><a href="https://wa.me/917075206045" target="_blank">💬 WhatsApp</a></li>
+                        <li><a href="mailto:info@tcrpride.com">✉️ info@tcrpride.com</a></li>
+                        <li><a href="location.html">📍 Brodipet 2/1, Guntur</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 TCR PRIDE. All Rights Reserved. | Premium City Hotel, Guntur
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
